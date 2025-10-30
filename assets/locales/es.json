@@ -1,0 +1,41 @@
+{
+  "app": {
+    "title": "ManitasAhora"
+  },
+  "search": {
+    "placeholder": "¿Qué necesitas hoy?"
+  },
+  "home": {
+    "headline": "Encuentra el profesional que necesitas, ¡al instante!",
+    "view_all": "Ver todos los profesionales"
+  },
+  "nav": {
+    "home": "Inicio",
+    "professionals": "Profesionales",
+    "requests": "Solicitudes",
+    "messages": "Mensajes",
+    "profile": "Perfil"
+  },
+  "categories": {
+    "electricians": "Electricistas",
+    "plumbers": "Fontaneros",
+    "masons": "Albañiles",
+    "painters": "Pintores",
+    "carpenters": "Carpinteros",
+    "technical_architects": "Aparejadores / Arquitectos Técnicos"
+  },
+  "surveyors": {
+    "title": "Aparejadores / Arquitectos Técnicos",
+    "cta": "Subir planos o solicitar certificado",
+    "cards": {
+      "energy_cert": "Certificados energéticos",
+      "plans": "Planos de reforma",
+      "contact": "Contactar técnico"
+    }
+  },
+  "actions": {
+    "upload_plans": "Subir planos",
+    "request_quote": "Solicitar presupuesto",
+    "contact": "Contactar"
+  }
+}

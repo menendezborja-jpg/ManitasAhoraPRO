@@ -1,0 +1,41 @@
+{
+  "app": {
+    "title": "ManitasAhora"
+  },
+  "search": {
+    "placeholder": "De quoi as-tu besoin aujourd’hui ?"
+  },
+  "home": {
+    "headline": "Trouvez le professionnel qu’il vous faut, instantanément !",
+    "view_all": "Voir tous les professionnels"
+  },
+  "nav": {
+    "home": "Accueil",
+    "professionals": "Pros",
+    "requests": "Demandes",
+    "messages": "Messages",
+    "profile": "Profil"
+  },
+  "categories": {
+    "electricians": "Électriciens",
+    "plumbers": "Plombiers",
+    "masons": "Maçons",
+    "painters": "Peintres",
+    "carpenters": "Menuisiers",
+    "technical_architects": "Architectes techniques"
+  },
+  "surveyors": {
+    "title": "Architectes techniques",
+    "cta": "Téléverser des plans ou demander un certificat",
+    "cards": {
+      "energy_cert": "Certificats énergétiques",
+      "plans": "Plans de rénovation",
+      "contact": "Contacter un technicien"
+    }
+  },
+  "actions": {
+    "upload_plans": "Téléverser des plans",
+    "request_quote": "Demander un devis",
+    "contact": "Contacter"
+  }
+}

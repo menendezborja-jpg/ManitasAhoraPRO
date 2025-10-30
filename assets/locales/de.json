@@ -1,0 +1,41 @@
+{
+  "app": {
+    "title": "ManitasAhora"
+  },
+  "search": {
+    "placeholder": "Was brauchst du heute?"
+  },
+  "home": {
+    "headline": "Finde sofort die Fachkraft, die du brauchst!",
+    "view_all": "Alle Fachleute anzeigen"
+  },
+  "nav": {
+    "home": "Start",
+    "professionals": "Profis",
+    "requests": "Anfragen",
+    "messages": "Nachrichten",
+    "profile": "Profil"
+  },
+  "categories": {
+    "electricians": "Elektriker",
+    "plumbers": "Klempner",
+    "masons": "Maurer",
+    "painters": "Maler",
+    "carpenters": "Tischler",
+    "technical_architects": "Technische Architekten"
+  },
+  "surveyors": {
+    "title": "Technische Architekten",
+    "cta": "Pläne hochladen oder Zertifikat anfordern",
+    "cards": {
+      "energy_cert": "Energiezertifikate",
+      "plans": "Umbaupläne",
+      "contact": "Techniker kontaktieren"
+    }
+  },
+  "actions": {
+    "upload_plans": "Pläne hochladen",
+    "request_quote": "Angebot anfordern",
+    "contact": "Kontakt"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "app": {
+    "title": "ManitasAhora"
+  },
+  "search": {
+    "placeholder": "Что вам нужно сегодня?"
+  },
+  "home": {
+    "headline": "Найдите нужного специалиста мгновенно!",
+    "view_all": "Смотреть всех специалистов"
+  },
+  "nav": {
+    "home": "Главная",
+    "professionals": "Специалисты",
+    "requests": "Заявки",
+    "messages": "Сообщения",
+    "profile": "Профиль"
+  },
+  "categories": {
+    "electricians": "Электрики",
+    "plumbers": "Сантехники",
+    "masons": "Каменщики",
+    "painters": "Маляры",
+    "carpenters": "Плотники",
+    "technical_architects": "Технические архитекторы"
+  },
+  "surveyors": {
+    "title": "Технические архитекторы",
+    "cta": "Загрузить планы или запросить сертификат",
+    "cards": {
+      "energy_cert": "Энергосертификаты",
+      "plans": "Планы ремонта",
+      "contact": "Связаться с техником"
+    }
+  },
+  "actions": {
+    "upload_plans": "Загрузить планы",
+    "request_quote": "Запросить смету",
+    "contact": "Связаться"
+  }
+}

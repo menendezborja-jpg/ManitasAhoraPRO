@@ -1,0 +1,41 @@
+{
+  "app": {
+    "title": "ManitasAhora"
+  },
+  "search": {
+    "placeholder": "你今天需要什么？"
+  },
+  "home": {
+    "headline": "立即找到你需要的专业人员！",
+    "view_all": "查看所有专业人士"
+  },
+  "nav": {
+    "home": "首页",
+    "professionals": "专业人士",
+    "requests": "请求",
+    "messages": "消息",
+    "profile": "我的"
+  },
+  "categories": {
+    "electricians": "电工",
+    "plumbers": "水管工",
+    "masons": "泥瓦工",
+    "painters": "油漆工",
+    "carpenters": "木工",
+    "technical_architects": "技术建筑师"
+  },
+  "surveyors": {
+    "title": "技术建筑师",
+    "cta": "上传图纸或申请证书",
+    "cards": {
+      "energy_cert": "能效证书",
+      "plans": "改造图纸",
+      "contact": "联系技师"
+    }
+  },
+  "actions": {
+    "upload_plans": "上传图纸",
+    "request_quote": "申请报价",
+    "contact": "联系"
+  }
+}

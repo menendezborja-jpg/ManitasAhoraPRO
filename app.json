@@ -1,0 +1,31 @@
+{
+  "expo": {
+    "name": "ManitasAhoraPRO",
+    "slug": "manitasahorapro-3-4-js-starter",
+    "scheme": "manitasahora",
+    "version": "3.4.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#FFFFFF"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.manitasahora.app"
+    },
+    "android": {
+      "package": "com.manitasahora.app",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#FFFFFF"
+      }
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static",
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}

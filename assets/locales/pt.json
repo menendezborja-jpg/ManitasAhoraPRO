@@ -1,0 +1,41 @@
+{
+  "app": {
+    "title": "ManitasAgora"
+  },
+  "search": {
+    "placeholder": "Do que você precisa hoje?"
+  },
+  "home": {
+    "headline": "Encontre o profissional que você precisa, na hora!",
+    "view_all": "Ver todos os profissionais"
+  },
+  "nav": {
+    "home": "Início",
+    "professionals": "Profissionais",
+    "requests": "Pedidos",
+    "messages": "Mensagens",
+    "profile": "Perfil"
+  },
+  "categories": {
+    "electricians": "Eletricistas",
+    "plumbers": "Encanadores",
+    "masons": "Pedreiros",
+    "painters": "Pintores",
+    "carpenters": "Carpinteiros",
+    "technical_architects": "Arquitetos Técnicos"
+  },
+  "surveyors": {
+    "title": "Arquitetos Técnicos",
+    "cta": "Enviar plantas ou solicitar certificado",
+    "cards": {
+      "energy_cert": "Certificados energéticos",
+      "plans": "Plantas de reforma",
+      "contact": "Contactar técnico"
+    }
+  },
+  "actions": {
+    "upload_plans": "Enviar plantas",
+    "request_quote": "Solicitar orçamento",
+    "contact": "Contactar"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "app": {
+    "title": "ManitasAhora"
+  },
+  "search": {
+    "placeholder": "What do you need today?"
+  },
+  "home": {
+    "headline": "Find the professional you need, instantly!",
+    "view_all": "See all professionals"
+  },
+  "nav": {
+    "home": "Home",
+    "professionals": "Pros",
+    "requests": "Requests",
+    "messages": "Messages",
+    "profile": "Profile"
+  },
+  "categories": {
+    "electricians": "Electricians",
+    "plumbers": "Plumbers",
+    "masons": "Masons",
+    "painters": "Painters",
+    "carpenters": "Carpenters",
+    "technical_architects": "Technical Architects"
+  },
+  "surveyors": {
+    "title": "Technical Architects",
+    "cta": "Upload plans or request certificate",
+    "cards": {
+      "energy_cert": "Energy certificates",
+      "plans": "Remodel plans",
+      "contact": "Contact technician"
+    }
+  },
+  "actions": {
+    "upload_plans": "Upload plans",
+    "request_quote": "Request quote",
+    "contact": "Contact"
+  }
+}

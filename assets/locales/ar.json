@@ -1,0 +1,41 @@
+{
+  "app": {
+    "title": "مانيتاس الآن"
+  },
+  "search": {
+    "placeholder": "ماذا تحتاج اليوم؟"
+  },
+  "home": {
+    "headline": "اعثر على المختص الذي تحتاجه فورًا!",
+    "view_all": "عرض جميع المتخصصين"
+  },
+  "nav": {
+    "home": "الرئيسية",
+    "professionals": "المحترفون",
+    "requests": "الطلبات",
+    "messages": "الرسائل",
+    "profile": "الملف الشخصي"
+  },
+  "categories": {
+    "electricians": "كهربائيون",
+    "plumbers": "سباكون",
+    "masons": "بناؤون",
+    "painters": "دهّانون",
+    "carpenters": "نجّارون",
+    "technical_architects": "المهندسون المعماريون الفنيون"
+  },
+  "surveyors": {
+    "title": "المهندسون المعماريون الفنيون",
+    "cta": "ارفع المخططات أو اطلب شهادة",
+    "cards": {
+      "energy_cert": "شهادات الطاقة",
+      "plans": "مخططات الترميم",
+      "contact": "التواصل مع الفني"
+    }
+  },
+  "actions": {
+    "upload_plans": "رفع المخططات",
+    "request_quote": "طلب عرض سعر",
+    "contact": "تواصل"
+  }
+}
